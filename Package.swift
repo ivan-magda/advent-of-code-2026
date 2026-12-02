@@ -1,0 +1,9 @@
+// swift-tools-version: 6.0
+import PackageDescription
+
+let package = Package(
+    name: "AdventOfCode2026",
+    targets: [
+        .executableTarget(name: "Day01")
+    ]
+)
