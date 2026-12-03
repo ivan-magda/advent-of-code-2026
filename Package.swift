@@ -4,6 +4,7 @@ import PackageDescription
 let package = Package(
     name: "AdventOfCode2026",
     targets: [
-        .executableTarget(name: "Day01")
+        .executableTarget(name: "Day01"),
+        .executableTarget(name: "Day02")
     ]
 )
