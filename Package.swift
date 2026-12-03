@@ -5,6 +5,7 @@ let package = Package(
     name: "AdventOfCode2026",
     targets: [
         .executableTarget(name: "Day01"),
-        .executableTarget(name: "Day02")
+        .executableTarget(name: "Day02"),
+        .executableTarget(name: "Day03")
     ]
 )
